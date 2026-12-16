@@ -33,4 +33,3 @@ KERNEL Nova is actively under development.
 Disclaimer:
 
 There was infact a little use of Artificial Intelligence in order to make kernel the best it can be.
-  - Ben E.
