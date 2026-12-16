@@ -15,7 +15,7 @@ lua5.4 kernel.lua perft 5        # perft (optionally followed by a FEN)
 
 Files: `kernel.lua` (UI), `tests.lua`, and `kernel/` = `tables.lua`, `board.lua`, `eval.lua`, `search.lua`, `registry.lua`, `game.lua`, `pgn.lua`.
 
-**Mobile / single file:** `kernel_single.lua` is the whole engine in ONE file (all modules embedded). Copy just that file to your phone (Termux: `pkg install lua54`) and run `lua5.4 kernel_single.lua`. It has everything except the test-suite (`bench`, `perft`, all game modes and PGN work).
+**Mobile / single file:** `kernel_single.lua` is the whole engine in ONE file (all modules embedded). Copy just that file to your executer (Termux: `pkg install lua54`) and run `lua5.4 kernel_single.lua`. It has everything except the test-suite (`bench`, `perft`, all game modes and PGN work).
 
 ## PGN export
 - During a game type `pgn` (print) or `pgn mygame.pgn` (save). When a game ends in normal mode you are asked whether to save it.
