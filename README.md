@@ -33,3 +33,8 @@ KERNEL Nova is actively under development.
 Disclaimer:
 
 There was infact a little use of Artificial Intelligence in order to make kernel the best it can be.
+
+
+you can go support us at our socials!
+
+https://www.youtube.com/channel/UCEMwrZs0egsVt-ELFtpaeTw
