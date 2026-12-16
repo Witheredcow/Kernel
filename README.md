@@ -1,6 +1,14 @@
 # KERNEL Nova
 
 The official KERNEL chess engine.
+Kernel is a chess engine designed by me as a fun project to do in middle school
+it is not anticipated to get as big as high level engines like stockfish.
+but it is made to play well
+thank you for reading this and getting kernel!
+anything and everything will helps me to keep working on kernel
+all help is needed and due to that i have made the decision to make kernel open-source
+Thank you.
+ - Ben E. (WitheredCow)
 
 ## Editions
 
